@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ro" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Songly · Un cântec personal în două minute</title><meta name="description" content="Creezi un cântec personal cu inteligență artificială: ne spui pentru cine e, iar Songly îl scrie, îl cântă și face un clip. În App Store și Google Play.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Songly · Un cântec personal în două minute"><meta property="og:description" content="Descarcă gratuit din App Store și Google Play. Un cântec personal în română, cu clip, în două minute."><meta property="og:image" content="https://songlysongsai.com/icon.png">
+<link rel="icon" href="../favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../img/ro/s1.webp">
+<link rel="stylesheet" href="../landing.css?v=1"><style>h1,h2,.brand{font-family:'Playfair Display',serif}html,body{font-family:'Rubik',sans-serif}.cf figcaption{direction:ltr}.skip{right:auto;left:8px}</style><link rel="alternate" hreflang="en" href="https://songlysongsai.com/en/"><link rel="alternate" hreflang="ro" href="https://songlysongsai.com/ro/"><link rel="alternate" hreflang="ka" href="https://songlysongsai.com/ka/"><link rel="alternate" hreflang="ar" href="https://songlysongsai.com/ar/"><link rel="alternate" hreflang="bg" href="https://songlysongsai.com/bg/"><link rel="alternate" hreflang="pl" href="https://songlysongsai.com/pl/"><link rel="alternate" hreflang="es" href="https://songlysongsai.com/es/"><link rel="alternate" hreflang="fr" href="https://songlysongsai.com/fr/"><link rel="alternate" hreflang="cs" href="https://songlysongsai.com/cs/"><link rel="alternate" hreflang="hu" href="https://songlysongsai.com/hu/"><link rel="alternate" hreflang="he" href="https://songlysongsai.com/"><link rel="alternate" hreflang="x-default" href="https://songlysongsai.com/en/"></head><body>
+<a class="skip" href="#stores">Sari la linkurile de descărcare</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main>
+<section class="hero" style="padding-bottom:0">
+<a class="brand" href="./"><img src="../icon.png" alt="" width="38" height="38">Songly</a>
+<h1>Un cântec personal în română,<br><em>în două minute</em></h1>
+<div class="stores" id="stores">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Descarcă Songly din App Store pentru iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Descarcă din</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Descarcă Songly din Google Play pentru Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Disponibil pe</small><b>Google Play</b></span></a>
+</div>
+<div class="stage" id="stage" aria-hidden="true">
+<div class="halo"></div>
+<div class="rig" id="rig">
+<div class="eq" id="eq"></div>
+<div class="chip c5"><i>Muzică de petrecere</i></div><div class="chip n c6"><i>♫</i></div>
+<div class="phone">
+<div class="back"><img src="../icon.png" alt=""></div>
+<div class="edge" style="transform:translateZ(-14px)"></div><div class="edge" style="transform:translateZ(-12px)"></div><div class="edge" style="transform:translateZ(-10px)"></div><div class="edge" style="transform:translateZ(-8px)"></div><div class="edge" style="transform:translateZ(-6px)"></div><div class="edge" style="transform:translateZ(-4px)"></div><div class="edge" style="transform:translateZ(-2px)"></div>
+<div class="face"></div>
+<div class="screen"><img src="../img/ro/s1.webp" alt="" class=on><img src="../img/ro/s2.webp" alt="" loading=lazy><img src="../img/ro/s3.webp" alt="" loading=lazy><img src="../img/ro/s4.webp" alt="" loading=lazy><img src="../img/ro/s5.webp" alt="" loading=lazy></div>
+<div class="glare" id="glare"></div>
+</div>
+<div class="chip c1"><i>Pop românesc</i></div><div class="chip n c2"><i>♪</i></div><div class="chip c3"><i>La mulți ani 🎂</i></div><div class="chip c4"><i>Manele</i></div>
+</div></div>
+<div class="cap"><p id="capt" aria-live="off">Ne spui pentru cine e cântecul</p><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<section><div class="wrap">
+<span class="kick rv">Cum funcționează</span>
+<h2 class="rv">De la idee la cântecul gata</h2>
+<p class="sub rv">Ne spui pentru cine e cântecul: zi de naștere, nuntă, cumătrie sau o glumă între prieteni. Noi scriem versurile, un solist le cântă, iar tu poți face și un clip cu poza ta.</p>
+<div class="cf" id="cf" tabindex="0" aria-label="Ecranele aplicației, derulează în lateral">
+<figure><img src="../img/ro/s5.webp" alt="Ecranul aplicației: Faci din orice cântec un clip" loading="lazy" width="640" height="1343"><figcaption>Faci din orice cântec un clip<small>Încarci o poză, iar versurile apar pe ea</small></figcaption></figure><figure><img src="../img/ro/s4.webp" alt="Ecranul aplicației: Două variante din care alegi" loading="lazy" width="640" height="1343"><figcaption>Două variante din care alegi<small>Salvezi și trimiți dintr-o atingere</small></figcaption></figure><figure><img src="../img/ro/s3.webp" alt="Ecranul aplicației: Alegi stilul și instrumentele" loading="lazy" width="640" height="1343"><figcaption>Alegi stilul și instrumentele<small>Muzică de petrecere, manele, pop, baladă și altele</small></figcaption></figure><figure><img src="../img/ro/s2.webp" alt="Ecranul aplicației: Versurile se scriu pentru tine" loading="lazy" width="640" height="1343"><figcaption>Versurile se scriu pentru tine<small>Le citești, schimbi ce vrei, apoi creezi</small></figcaption></figure><figure><img src="../img/ro/s1.webp" alt="Ecranul aplicației: Scrii pentru cine e cântecul" loading="lazy" width="640" height="1343"><figcaption>Scrii pentru cine e cântecul<small>Zi de naștere, nuntă sau doar de distracție</small></figcaption></figure>
+</div>
+<p class="swipe" aria-hidden="true">← Glisează în lateral →</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="kick rv">Ce primești</span>
+<h2 class="rv">Un studio întreg în buzunar</h2>
+<p class="sub rv">Poți crea și cântece profesionale în orice stil muzical vrei, ba chiar să faci din asta o afacere: cântec și clip, plus propriul tău solist AI, care îți poate aduce bani.</p>
+<div class="cards">
+<div class="card rv"><div class="ic" aria-hidden="true">✍️</div><b>Versuri scrise pentru tine</b><span>În română firească, cu rime și refren care se lipește. Citești, editezi și abia apoi creezi.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎤</div><b>Solist sau solistă</b><span>Muzică de petrecere, manele, pop, baladă și altele. Primești două variante.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎬</div><b>Clip cu versurile</b><span>Încarci o poză, iar versurile apar pe ea exact când sunt cântate.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎶</div><b>Orice stil muzical</b><span>Muzică de petrecere, lăutărească, populară, pop, trap, balade și altele, la calitate profesională.</span></div><div class="card rv"><div class="ic" aria-hidden="true">💼</div><b>Fă din asta o afacere</b><span>Îți construiești un solist AI cu voce constantă, scoți cântece și clipuri și le publici.</span></div><div class="card rv"><div class="ic" aria-hidden="true">📲</div><b>Salvezi și trimiți</b><span>În galerie, în fișiere, pe WhatsApp și Instagram dintr-o atingere.</span></div>
+</div></div></section>
+
+<section class="end"><div class="wrap">
+<img class="disc rv" src="../icon.png" alt="" width="150" height="150">
+<h2 class="rv">Primul tău cântec e la două minute distanță</h2>
+<p class="sub rv">Descarci, te înregistrezi și creezi primul cântec.</p>
+<div class="stores" id="stores2">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Descarcă Songly din App Store pentru iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Descarcă din</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Descarcă Songly din Google Play pentru Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Disponibil pe</small><b>Google Play</b></span></a>
+</div>
+</div></section>
+</main>
+<footer><a href="../en/legal.html">Toate documentele</a><a href="../en/terms.html">Termeni de utilizare</a><a href="../en/privacy.html">Politica de confidențialitate</a><a href="../en/content.html">Reguli de conținut</a><a href="../en/ai-rights.html">AI și drepturi</a><a href="../en/refunds.html">Anulări și rambursări</a><a href="../en/accessibility.html">Accesibilitate</a><a href="../en/support.html">Asistență clienți</a><a href="mailto:songlysongsai@gmail.com">songlysongsai@gmail.com</a><span>Songly · Tal Geker · Cod fiscal 213026958</span></footer>
+<div class="bar" id="bar">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Descarcă Songly din App Store pentru iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Descarcă din</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Descarcă Songly din Google Play pentru Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Disponibil pe</small><b>Google Play</b></span></a>
+</div>
+<script>window.SONGLY_CAPS=["Ne spui pentru cine e cântecul", "Versurile se scriu pentru tine", "Alegi stilul, atmosfera și instrumentele", "Primești două variante", "Și faci din cântec un clip"]</script><script src="../landing.js?v=2"></script>
+</body></html>

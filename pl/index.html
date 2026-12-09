@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pl" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Songly · Osobista piosenka w dwie minuty</title><meta name="description" content="Stwórz osobistą piosenkę z AI: powiedz, dla kogo jest, a Songly ją napisze, zaśpiewa i zrobi klip. W App Store i Google Play.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Songly · Osobista piosenka w dwie minuty"><meta property="og:description" content="Pobierz za darmo z App Store i Google Play. Osobista piosenka po polsku, z klipem, w dwie minuty."><meta property="og:image" content="https://songlysongsai.com/icon.png">
+<link rel="icon" href="../favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../img/pl/s1.webp">
+<link rel="stylesheet" href="../landing.css?v=1"><style>h1,h2,.brand{font-family:'Playfair Display',serif}html,body{font-family:'Rubik',sans-serif}.cf figcaption{direction:ltr}.skip{right:auto;left:8px}</style><link rel="alternate" hreflang="en" href="https://songlysongsai.com/en/"><link rel="alternate" hreflang="ro" href="https://songlysongsai.com/ro/"><link rel="alternate" hreflang="ka" href="https://songlysongsai.com/ka/"><link rel="alternate" hreflang="ar" href="https://songlysongsai.com/ar/"><link rel="alternate" hreflang="bg" href="https://songlysongsai.com/bg/"><link rel="alternate" hreflang="pl" href="https://songlysongsai.com/pl/"><link rel="alternate" hreflang="es" href="https://songlysongsai.com/es/"><link rel="alternate" hreflang="fr" href="https://songlysongsai.com/fr/"><link rel="alternate" hreflang="cs" href="https://songlysongsai.com/cs/"><link rel="alternate" hreflang="hu" href="https://songlysongsai.com/hu/"><link rel="alternate" hreflang="he" href="https://songlysongsai.com/"><link rel="alternate" hreflang="x-default" href="https://songlysongsai.com/en/"></head><body>
+<a class="skip" href="#stores">Przejdź do linków pobierania</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main>
+<section class="hero" style="padding-bottom:0">
+<a class="brand" href="./"><img src="../icon.png" alt="" width="38" height="38">Songly</a>
+<h1>Osobista piosenka po polsku,<br><em>w dwie minuty</em></h1>
+<div class="stores" id="stores">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Pobierz Songly z App Store na iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Pobierz z</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Pobierz Songly z Google Play na Androida"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Pobierz z</small><b>Google Play</b></span></a>
+</div>
+<div class="stage" id="stage" aria-hidden="true">
+<div class="halo"></div>
+<div class="rig" id="rig">
+<div class="eq" id="eq"></div>
+<div class="chip c5"><i>Disco polo</i></div><div class="chip n c6"><i>♫</i></div>
+<div class="phone">
+<div class="back"><img src="../icon.png" alt=""></div>
+<div class="edge" style="transform:translateZ(-14px)"></div><div class="edge" style="transform:translateZ(-12px)"></div><div class="edge" style="transform:translateZ(-10px)"></div><div class="edge" style="transform:translateZ(-8px)"></div><div class="edge" style="transform:translateZ(-6px)"></div><div class="edge" style="transform:translateZ(-4px)"></div><div class="edge" style="transform:translateZ(-2px)"></div>
+<div class="face"></div>
+<div class="screen"><img src="../img/pl/s1.webp" alt="" class=on><img src="../img/pl/s2.webp" alt="" loading=lazy><img src="../img/pl/s3.webp" alt="" loading=lazy><img src="../img/pl/s4.webp" alt="" loading=lazy><img src="../img/pl/s5.webp" alt="" loading=lazy></div>
+<div class="glare" id="glare"></div>
+</div>
+<div class="chip c1"><i>Pop</i></div><div class="chip n c2"><i>♪</i></div><div class="chip c3"><i>Urodziny 🎂</i></div><div class="chip c4"><i>Rap</i></div>
+</div></div>
+<div class="cap"><p id="capt" aria-live="off">Mówisz, dla kogo jest piosenka</p><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<section><div class="wrap">
+<span class="kick rv">Jak to działa</span>
+<h2 class="rv">Od pomysłu do gotowej piosenki</h2>
+<p class="sub rv">Mówisz, dla kogo jest piosenka: urodziny, wesele, imieniny albo żart wśród znajomych. My piszemy tekst, wokalista go śpiewa, a ty możesz zrobić też klip ze swoim zdjęciem.</p>
+<div class="cf" id="cf" tabindex="0" aria-label="Ekrany aplikacji, przewiń w bok">
+<figure><img src="../img/pl/s5.webp" alt="Ekran aplikacji: Każda piosenka jako klip" loading="lazy" width="640" height="1343"><figcaption>Każda piosenka jako klip<small>Wgrywasz zdjęcie, a tekst pojawia się na nim</small></figcaption></figure><figure><img src="../img/pl/s4.webp" alt="Ekran aplikacji: Dwie wersje do wyboru" loading="lazy" width="640" height="1343"><figcaption>Dwie wersje do wyboru<small>Zapisujesz i wysyłasz jednym dotknięciem</small></figcaption></figure><figure><img src="../img/pl/s3.webp" alt="Ekran aplikacji: Wybierasz styl i instrumenty" loading="lazy" width="640" height="1343"><figcaption>Wybierasz styl i instrumenty<small>Disco polo, pop, rap, ballada i więcej</small></figcaption></figure><figure><img src="../img/pl/s2.webp" alt="Ekran aplikacji: Tekst pisze się dla ciebie" loading="lazy" width="640" height="1343"><figcaption>Tekst pisze się dla ciebie<small>Czytasz, zmieniasz, co chcesz, i dopiero tworzysz</small></figcaption></figure><figure><img src="../img/pl/s1.webp" alt="Ekran aplikacji: Piszesz, dla kogo jest piosenka" loading="lazy" width="640" height="1343"><figcaption>Piszesz, dla kogo jest piosenka<small>Urodziny, wesele albo po prostu dla zabawy</small></figcaption></figure>
+</div>
+<p class="swipe" aria-hidden="true">← Przesuń w bok →</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="kick rv">Co dostajesz</span>
+<h2 class="rv">Całe studio w kieszeni</h2>
+<p class="sub rv">Możesz też tworzyć profesjonalne piosenki w dowolnym stylu, a nawet zrobić z tego biznes: piosenka i klip oraz własny wokalista AI, który może na siebie zarabiać.</p>
+<div class="cards">
+<div class="card rv"><div class="ic" aria-hidden="true">✍️</div><b>Tekst pisany dla ciebie</b><span>Naturalną polszczyzną, z rymami i chwytliwym refrenem. Czytasz, poprawiasz i dopiero tworzysz.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎤</div><b>Wokalista lub wokalistka</b><span>Disco polo, pop, rap, ballada i więcej. Dostajesz dwie wersje do wyboru.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎬</div><b>Klip z tekstem</b><span>Wgrywasz zdjęcie, a tekst pojawia się na nim dokładnie wtedy, gdy jest śpiewany.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎶</div><b>Każdy styl muzyczny</b><span>Disco polo, pop, rap, rock, biesiadne, ballady i więcej, w profesjonalnej jakości.</span></div><div class="card rv"><div class="ic" aria-hidden="true">💼</div><b>Zrób z tego biznes</b><span>Stwórz wokalistę AI ze stałym głosem, wydawaj piosenki i klipy i publikuj je.</span></div><div class="card rv"><div class="ic" aria-hidden="true">📲</div><b>Zapisujesz i wysyłasz</b><span>Do galerii, plików, na WhatsAppa i Instagrama jednym dotknięciem.</span></div>
+</div></div></section>
+
+<section class="end"><div class="wrap">
+<img class="disc rv" src="../icon.png" alt="" width="150" height="150">
+<h2 class="rv">Twoja pierwsza piosenka jest o dwie minuty stąd</h2>
+<p class="sub rv">Pobierasz, rejestrujesz się i tworzysz pierwszą piosenkę.</p>
+<div class="stores" id="stores2">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Pobierz Songly z App Store na iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Pobierz z</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Pobierz Songly z Google Play na Androida"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Pobierz z</small><b>Google Play</b></span></a>
+</div>
+</div></section>
+</main>
+<footer><a href="../en/legal.html">Wszystkie dokumenty</a><a href="../en/terms.html">Regulamin</a><a href="../en/privacy.html">Polityka prywatności</a><a href="../en/content.html">Zasady treści</a><a href="../en/ai-rights.html">AI i prawa</a><a href="../en/refunds.html">Anulowanie i zwroty</a><a href="../en/accessibility.html">Dostępność</a><a href="../en/support.html">Obsługa klienta</a><a href="mailto:songlysongsai@gmail.com">songlysongsai@gmail.com</a><span>Songly · Tal Geker · Numer identyfikacyjny 213026958</span></footer>
+<div class="bar" id="bar">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Pobierz Songly z App Store na iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Pobierz z</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Pobierz Songly z Google Play na Androida"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Pobierz z</small><b>Google Play</b></span></a>
+</div>
+<script>window.SONGLY_CAPS=["Mówisz, dla kogo jest piosenka", "Tekst pisze się dla ciebie", "Wybierasz styl, nastrój i instrumenty", "Dostajesz dwie wersje", "I robisz z piosenki klip"]</script><script src="../landing.js?v=2"></script>
+</body></html>

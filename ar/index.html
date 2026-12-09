@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Songly · أغنية خاصة في دقيقتين</title><meta name="description" content="اصنع أغنية خاصة بالذكاء الاصطناعي: قل لنا لمن الأغنية، وSongly تكتبها وتغنّيها وتصنع لها كليب. على App Store وGoogle Play.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Songly · أغنية خاصة في دقيقتين"><meta property="og:description" content="حمّله مجانًا من App Store وGoogle Play. أغنية خاصة بالعربي، مع كليب، في دقيقتين."><meta property="og:image" content="https://songlysongsai.com/icon.png">
+<link rel="icon" href="../favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@800&family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../img/ar/s1.webp">
+<link rel="stylesheet" href="../landing.css?v=1"><style>h1,h2,.brand{font-family:'Noto Kufi Arabic',sans-serif}html,body{font-family:'Rubik',sans-serif}</style><link rel="alternate" hreflang="en" href="https://songlysongsai.com/en/"><link rel="alternate" hreflang="ro" href="https://songlysongsai.com/ro/"><link rel="alternate" hreflang="ka" href="https://songlysongsai.com/ka/"><link rel="alternate" hreflang="ar" href="https://songlysongsai.com/ar/"><link rel="alternate" hreflang="bg" href="https://songlysongsai.com/bg/"><link rel="alternate" hreflang="pl" href="https://songlysongsai.com/pl/"><link rel="alternate" hreflang="es" href="https://songlysongsai.com/es/"><link rel="alternate" hreflang="fr" href="https://songlysongsai.com/fr/"><link rel="alternate" hreflang="cs" href="https://songlysongsai.com/cs/"><link rel="alternate" hreflang="hu" href="https://songlysongsai.com/hu/"><link rel="alternate" hreflang="he" href="https://songlysongsai.com/"><link rel="alternate" hreflang="x-default" href="https://songlysongsai.com/en/"></head><body>
+<a class="skip" href="#stores">الانتقال إلى روابط التحميل</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main>
+<section class="hero" style="padding-bottom:0">
+<a class="brand" href="./"><img src="../icon.png" alt="" width="38" height="38">Songly</a>
+<h1>أغنية خاصة بالعربي،<br><em>في دقيقتين</em></h1>
+<div class="stores" id="stores">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="تحميل Songly من App Store للآيفون"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>حمّله من</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="تحميل Songly من Google Play للأندرويد"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>احصل عليه من</small><b>Google Play</b></span></a>
+</div>
+<div class="stage" id="stage" aria-hidden="true">
+<div class="halo"></div>
+<div class="rig" id="rig">
+<div class="eq" id="eq"></div>
+<div class="chip c5"><i>خليجي</i></div><div class="chip n c6"><i>♫</i></div>
+<div class="phone">
+<div class="back"><img src="../icon.png" alt=""></div>
+<div class="edge" style="transform:translateZ(-14px)"></div><div class="edge" style="transform:translateZ(-12px)"></div><div class="edge" style="transform:translateZ(-10px)"></div><div class="edge" style="transform:translateZ(-8px)"></div><div class="edge" style="transform:translateZ(-6px)"></div><div class="edge" style="transform:translateZ(-4px)"></div><div class="edge" style="transform:translateZ(-2px)"></div>
+<div class="face"></div>
+<div class="screen"><img src="../img/ar/s1.webp" alt="" class=on><img src="../img/ar/s2.webp" alt="" loading=lazy><img src="../img/ar/s3.webp" alt="" loading=lazy><img src="../img/ar/s4.webp" alt="" loading=lazy><img src="../img/ar/s5.webp" alt="" loading=lazy></div>
+<div class="glare" id="glare"></div>
+</div>
+<div class="chip c1"><i>بوب عربي</i></div><div class="chip n c2"><i>♪</i></div><div class="chip c3"><i>عيد ميلاد 🎂</i></div><div class="chip c4"><i>شيلات</i></div>
+</div></div>
+<div class="cap"><p id="capt" aria-live="off">قل لنا لمن الأغنية</p><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<section><div class="wrap">
+<span class="kick rv">كيف يشتغل</span>
+<h2 class="rv">من الفكرة لأغنية جاهزة</h2>
+<p class="sub rv">قل لنا لمن الأغنية: عيد ميلاد، عرس، تخرّج أو نكتة بين الربع. نكتب الكلمات، ومطرب يغنّيها، وتقدر تسوي كليب بصورتك.</p>
+<div class="cf" id="cf" tabindex="0" aria-label="شاشات التطبيق، اسحب للجنب">
+<figure><img src="../img/ar/s5.webp" alt="شاشة التطبيق: حوّل أي أغنية لكليب" loading="lazy" width="640" height="1343"><figcaption>حوّل أي أغنية لكليب<small>ارفع صورة، والكلمات تطلع عليها</small></figcaption></figure><figure><img src="../img/ar/s4.webp" alt="شاشة التطبيق: نسختين تختار منهم" loading="lazy" width="640" height="1343"><figcaption>نسختين تختار منهم<small>احفظ وأرسل بضغطة</small></figcaption></figure><figure><img src="../img/ar/s3.webp" alt="شاشة التطبيق: اختر الستايل والآلات" loading="lazy" width="640" height="1343"><figcaption>اختر الستايل والآلات<small>خليجي، بوب عربي، شيلات وغيرها</small></figcaption></figure><figure><img src="../img/ar/s2.webp" alt="شاشة التطبيق: الكلمات تنكتب لك" loading="lazy" width="640" height="1343"><figcaption>الكلمات تنكتب لك<small>تقراها، تغيّر اللي تبيه، وبعدين تصنع</small></figcaption></figure><figure><img src="../img/ar/s1.webp" alt="شاشة التطبيق: اكتب لمن الأغنية" loading="lazy" width="640" height="1343"><figcaption>اكتب لمن الأغنية<small>عيد ميلاد، عرس أو بس للضحك</small></figcaption></figure>
+</div>
+<p class="swipe" aria-hidden="true">← اسحب للجنب →</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="kick rv">وش تحصل</span>
+<h2 class="rv">استوديو كامل في جيبك</h2>
+<p class="sub rv">تقدر بعد تصنع أغاني احترافية بأي ستايل موسيقي، وحتى تحوّلها لبزنس: أغنية وكليب، ومطرب AI خاص فيك يقدر يجيب لك فلوس.</p>
+<div class="cards">
+<div class="card rv"><div class="ic" aria-hidden="true">✍️</div><b>كلمات تنكتب لك</b><span>بعربي طبيعي، مع قافية وكورس يعلق بالراس. تقرا، تعدّل، وبعدين تصنع.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎤</div><b>مطرب أو مطربة</b><span>خليجي، بوب عربي، شيلات وغيرها. تاخذ نسختين تختار منهم.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎬</div><b>كليب مع الكلمات</b><span>ارفع صورة، والكلمات تطلع عليها بالضبط وقت ما تنغنّى.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎶</div><b>كل ستايل موسيقي</b><span>خليجي، بوب عربي، مصري، طرب، راب وغيرها، بجودة احترافية.</span></div><div class="card rv"><div class="ic" aria-hidden="true">💼</div><b>حوّلها لبزنس</b><span>سوّ مطرب AI بصوت ثابت، نزّل أغاني وكليبات وانشرها.</span></div><div class="card rv"><div class="ic" aria-hidden="true">📲</div><b>احفظ وأرسل</b><span>للصور، للملفات، للواتساب والانستقرام بضغطة وحدة.</span></div>
+</div></div></section>
+
+<section class="end"><div class="wrap">
+<img class="disc rv" src="../icon.png" alt="" width="150" height="150">
+<h2 class="rv">أغنيتك الأولى على بعد دقيقتين</h2>
+<p class="sub rv">حمّل، سجّل، واصنع أول أغنية.</p>
+<div class="stores" id="stores2">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="تحميل Songly من App Store للآيفون"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>حمّله من</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="تحميل Songly من Google Play للأندرويد"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>احصل عليه من</small><b>Google Play</b></span></a>
+</div>
+</div></section>
+</main>
+<footer><a href="../en/legal.html">كل المستندات</a><a href="../en/terms.html">شروط الاستخدام</a><a href="../en/privacy.html">سياسة الخصوصية</a><a href="../en/content.html">قواعد المحتوى</a><a href="../en/ai-rights.html">الذكاء الاصطناعي والحقوق</a><a href="../en/refunds.html">الإلغاء والاسترداد</a><a href="../en/accessibility.html">إمكانية الوصول</a><a href="../en/support.html">خدمة العملاء</a><a href="mailto:songlysongsai@gmail.com">songlysongsai@gmail.com</a><span>Songly · Tal Geker · رقم السجل 213026958</span></footer>
+<div class="bar" id="bar">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="تحميل Songly من App Store للآيفون"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>حمّله من</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="تحميل Songly من Google Play للأندرويد"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>احصل عليه من</small><b>Google Play</b></span></a>
+</div>
+<script>window.SONGLY_CAPS=["قل لنا لمن الأغنية", "الكلمات تنكتب لك", "اختر الستايل والجو والآلات", "خذ نسختين واختر", "وحوّل الأغنية لكليب"]</script><script src="../landing.js?v=2"></script>
+</body></html>

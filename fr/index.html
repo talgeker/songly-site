@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Songly · Une chanson personnalisée en deux minutes</title><meta name="description" content="Crée une chanson personnalisée avec l&#x27;IA : dis-nous pour qui elle est, et Songly l&#x27;écrit, la chante et en fait un clip. Sur l&#x27;App Store et Google Play.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Songly · Une chanson personnalisée en deux minutes"><meta property="og:description" content="Télécharge-la gratuitement sur l&#x27;App Store et Google Play. Une chanson personnalisée en français, avec clip, en deux minutes."><meta property="og:image" content="https://songlysongsai.com/icon.png">
+<link rel="icon" href="../favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../img/fr/s1.webp">
+<link rel="stylesheet" href="../landing.css?v=1"><style>h1,h2,.brand{font-family:'Playfair Display',serif}html,body{font-family:'Rubik',sans-serif}.cf figcaption{direction:ltr}.skip{right:auto;left:8px}</style><link rel="alternate" hreflang="en" href="https://songlysongsai.com/en/"><link rel="alternate" hreflang="ro" href="https://songlysongsai.com/ro/"><link rel="alternate" hreflang="ka" href="https://songlysongsai.com/ka/"><link rel="alternate" hreflang="ar" href="https://songlysongsai.com/ar/"><link rel="alternate" hreflang="bg" href="https://songlysongsai.com/bg/"><link rel="alternate" hreflang="pl" href="https://songlysongsai.com/pl/"><link rel="alternate" hreflang="es" href="https://songlysongsai.com/es/"><link rel="alternate" hreflang="fr" href="https://songlysongsai.com/fr/"><link rel="alternate" hreflang="cs" href="https://songlysongsai.com/cs/"><link rel="alternate" hreflang="hu" href="https://songlysongsai.com/hu/"><link rel="alternate" hreflang="he" href="https://songlysongsai.com/"><link rel="alternate" hreflang="x-default" href="https://songlysongsai.com/en/"></head><body>
+<a class="skip" href="#stores">Aller aux liens de téléchargement</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main>
+<section class="hero" style="padding-bottom:0">
+<a class="brand" href="./"><img src="../icon.png" alt="" width="38" height="38">Songly</a>
+<h1>Une chanson personnalisée en français,<br><em>en deux minutes</em></h1>
+<div class="stores" id="stores">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Télécharger Songly sur l&#x27;App Store pour iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Télécharger dans l&#x27;</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Télécharger Songly sur Google Play pour Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Disponible sur</small><b>Google Play</b></span></a>
+</div>
+<div class="stage" id="stage" aria-hidden="true">
+<div class="halo"></div>
+<div class="rig" id="rig">
+<div class="eq" id="eq"></div>
+<div class="chip c5"><i>Variété française</i></div><div class="chip n c6"><i>♫</i></div>
+<div class="phone">
+<div class="back"><img src="../icon.png" alt=""></div>
+<div class="edge" style="transform:translateZ(-14px)"></div><div class="edge" style="transform:translateZ(-12px)"></div><div class="edge" style="transform:translateZ(-10px)"></div><div class="edge" style="transform:translateZ(-8px)"></div><div class="edge" style="transform:translateZ(-6px)"></div><div class="edge" style="transform:translateZ(-4px)"></div><div class="edge" style="transform:translateZ(-2px)"></div>
+<div class="face"></div>
+<div class="screen"><img src="../img/fr/s1.webp" alt="" class=on><img src="../img/fr/s2.webp" alt="" loading=lazy><img src="../img/fr/s3.webp" alt="" loading=lazy><img src="../img/fr/s4.webp" alt="" loading=lazy><img src="../img/fr/s5.webp" alt="" loading=lazy></div>
+<div class="glare" id="glare"></div>
+</div>
+<div class="chip c1"><i>Pop urbaine</i></div><div class="chip n c2"><i>♪</i></div><div class="chip c3"><i>Anniversaire 🎂</i></div><div class="chip c4"><i>Rap FR</i></div>
+</div></div>
+<div class="cap"><p id="capt" aria-live="off">Dis-nous pour qui est la chanson</p><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<section><div class="wrap">
+<span class="kick rv">Comment ça marche</span>
+<h2 class="rv">De l&#x27;idée à la chanson finie</h2>
+<p class="sub rv">Dis-nous pour qui est la chanson : un anniversaire, un mariage, un départ ou une blague entre potes. On écrit les paroles, une voix les chante, et tu peux même faire un clip avec ta photo.</p>
+<div class="cf" id="cf" tabindex="0" aria-label="Écrans de l&#x27;application, fais défiler sur le côté">
+<figure><img src="../img/fr/s5.webp" alt="Écran de l&#x27;application : Chaque chanson devient un clip" loading="lazy" width="640" height="1343"><figcaption>Chaque chanson devient un clip<small>Tu ajoutes une photo et les paroles s&#x27;affichent dessus</small></figcaption></figure><figure><img src="../img/fr/s4.webp" alt="Écran de l&#x27;application : Deux versions au choix" loading="lazy" width="640" height="1343"><figcaption>Deux versions au choix<small>Tu sauvegardes et tu envoies en un geste</small></figcaption></figure><figure><img src="../img/fr/s3.webp" alt="Écran de l&#x27;application : Tu choisis le style et les instruments" loading="lazy" width="640" height="1343"><figcaption>Tu choisis le style et les instruments<small>Variété, pop urbaine, rap, ballade et plus</small></figcaption></figure><figure><img src="../img/fr/s2.webp" alt="Écran de l&#x27;application : Les paroles sont écrites pour toi" loading="lazy" width="640" height="1343"><figcaption>Les paroles sont écrites pour toi<small>Tu les lis, tu changes ce que tu veux, puis tu crées</small></figcaption></figure><figure><img src="../img/fr/s1.webp" alt="Écran de l&#x27;application : Tu écris pour qui est la chanson" loading="lazy" width="640" height="1343"><figcaption>Tu écris pour qui est la chanson<small>Un anniversaire, un mariage ou juste pour rire</small></figcaption></figure>
+</div>
+<p class="swipe" aria-hidden="true">← Fais glisser sur le côté →</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="kick rv">Ce que tu obtiens</span>
+<h2 class="rv">Un studio complet dans ta poche</h2>
+<p class="sub rv">Tu peux aussi créer des chansons pro dans n&#x27;importe quel style, et même en faire un business : une chanson et un clip, et ton propre chanteur IA qui peut te rapporter de l&#x27;argent.</p>
+<div class="cards">
+<div class="card rv"><div class="ic" aria-hidden="true">✍️</div><b>Des paroles écrites pour toi</b><span>En français naturel, avec des rimes et un refrain qui reste en tête. Tu lis, tu modifies, puis tu crées.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎤</div><b>Une voix masculine ou féminine</b><span>Variété, pop urbaine, rap, ballade et plus. Tu reçois deux versions au choix.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎬</div><b>Un clip avec les paroles</b><span>Tu ajoutes une photo, et les paroles s&#x27;affichent pile au moment où elles sont chantées.</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎶</div><b>Tous les styles de musique</b><span>Variété, pop, rap, chanson, zouk, ballades et plus, en qualité pro.</span></div><div class="card rv"><div class="ic" aria-hidden="true">💼</div><b>En faire un business</b><span>Crée un chanteur IA avec une voix fixe, sors des chansons et des clips, et publie-les.</span></div><div class="card rv"><div class="ic" aria-hidden="true">📲</div><b>Tu sauvegardes et tu envoies</b><span>Dans ta galerie, tes fichiers, sur WhatsApp et Instagram en un geste.</span></div>
+</div></div></section>
+
+<section class="end"><div class="wrap">
+<img class="disc rv" src="../icon.png" alt="" width="150" height="150">
+<h2 class="rv">Ta première chanson est à deux minutes</h2>
+<p class="sub rv">Tu télécharges, tu t’inscris et tu crées ta première chanson.</p>
+<div class="stores" id="stores2">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Télécharger Songly sur l&#x27;App Store pour iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Télécharger dans l&#x27;</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Télécharger Songly sur Google Play pour Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Disponible sur</small><b>Google Play</b></span></a>
+</div>
+</div></section>
+</main>
+<footer><a href="../en/legal.html">Tous les documents</a><a href="../en/terms.html">Conditions d&#x27;utilisation</a><a href="../en/privacy.html">Politique de confidentialité</a><a href="../en/content.html">Règles de contenu</a><a href="../en/ai-rights.html">IA et droits</a><a href="../en/refunds.html">Annulations et remboursements</a><a href="../en/accessibility.html">Accessibilité</a><a href="../en/support.html">Service client</a><a href="mailto:songlysongsai@gmail.com">songlysongsai@gmail.com</a><span>Songly · Tal Geker · Numéro d’identification 213026958</span></footer>
+<div class="bar" id="bar">
+<a class="store as" href="https://apps.apple.com/app/id6822004056" aria-label="Télécharger Songly sur l&#x27;App Store pour iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Télécharger dans l&#x27;</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Télécharger Songly sur Google Play pour Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>Disponible sur</small><b>Google Play</b></span></a>
+</div>
+<script>window.SONGLY_CAPS=["Dis-nous pour qui est la chanson", "Les paroles sont écrites pour toi", "Choisis le style, l'ambiance et les instruments", "Tu reçois deux versions", "Et tu fais de la chanson un clip"]</script><script src="../landing.js?v=2"></script>
+</body></html>

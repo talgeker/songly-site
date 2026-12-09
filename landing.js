@@ -13,7 +13,7 @@
 
   // ---- screens ----
   var shots=[].slice.call(d.querySelectorAll('.screen img')),dots=[].slice.call(d.querySelectorAll('.dots i')),cap=d.getElementById('capt'),cur=0;
-  var caps=['מספרים על מי השיר','המילים נכתבות בשבילכם','בוחרים סגנון, אווירה וכלים','מקבלים שתי גרסאות לבחירה','והופכים את השיר לקליפ'];
+  var caps=window.SONGLY_CAPS||['מספרים על מי השיר','המילים נכתבות בשבילכם','בוחרים סגנון, אווירה וכלים','מקבלים שתי גרסאות לבחירה','והופכים את השיר לקליפ'];
   function show(n){cur=n;shots.forEach(function(s,i){s.classList.toggle('on',i===n)});dots.forEach(function(s,i){s.classList.toggle('on',i===n)});cap.textContent=caps[n]}
   if(!reduce)setInterval(function(){show((cur+1)%shots.length)},3200);
 
