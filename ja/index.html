@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Songly · あなただけの歌を2分で</title><meta name="description" content="AIでオリジナルソングを作成：誰のための曲か伝えるだけで、Songlyが歌詞を書き、歌い、歌詞動画まで作ります。App StoreとGoogle Playで。">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Songly · あなただけの歌を2分で"><meta property="og:description" content="App StoreとGoogle Playで無料ダウンロード。日本語のオリジナルソングを歌詞動画付きで、2分で。"><meta property="og:image" content="https://songlysongsai.com/icon.png">
+<link rel="icon" href="../favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../img/ja/s1.webp">
+<link rel="stylesheet" href="../landing.css?v=1"><style>h1,h2,.brand{font-family:'Noto Sans JP',sans-serif}html,body{font-family:'Noto Sans JP',sans-serif}.cf figcaption{direction:ltr}.skip{right:auto;left:8px}</style><link rel="alternate" hreflang="en" href="https://songlysongsai.com/en/"><link rel="alternate" hreflang="ro" href="https://songlysongsai.com/ro/"><link rel="alternate" hreflang="ka" href="https://songlysongsai.com/ka/"><link rel="alternate" hreflang="ar" href="https://songlysongsai.com/ar/"><link rel="alternate" hreflang="bg" href="https://songlysongsai.com/bg/"><link rel="alternate" hreflang="pl" href="https://songlysongsai.com/pl/"><link rel="alternate" hreflang="es" href="https://songlysongsai.com/es/"><link rel="alternate" hreflang="fr" href="https://songlysongsai.com/fr/"><link rel="alternate" hreflang="cs" href="https://songlysongsai.com/cs/"><link rel="alternate" hreflang="hu" href="https://songlysongsai.com/hu/"><link rel="alternate" hreflang="ar-il" href="https://songlysongsai.com/ar-il/"><link rel="alternate" hreflang="en-ca" href="https://songlysongsai.com/en-ca/"><link rel="alternate" hreflang="ja" href="https://songlysongsai.com/ja/"><link rel="alternate" hreflang="it" href="https://songlysongsai.com/it/"><link rel="alternate" hreflang="de" href="https://songlysongsai.com/de/"><link rel="alternate" hreflang="pt" href="https://songlysongsai.com/pt/"><link rel="alternate" hreflang="pt-br" href="https://songlysongsai.com/pt-br/"><link rel="alternate" hreflang="he" href="https://songlysongsai.com/"><link rel="alternate" hreflang="x-default" href="https://songlysongsai.com/en/"></head><body>
+<a class="skip" href="#stores">ダウンロードリンクへ移動</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main>
+<section class="hero" style="padding-bottom:0">
+<a class="brand" href="./"><img src="../icon.png" alt="" width="38" height="38">Songly</a>
+<h1>あなただけの日本語の歌を、<br><em>たった2分で</em></h1>
+<div class="stores" id="stores">
+<a class="store as" href="https://apps.apple.com/jp/app/id6822004056" aria-label="iPhone向けSonglyをApp Storeからダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>ダウンロード：</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Android向けSonglyをGoogle Playからダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>手に入れよう：</small><b>Google Play</b></span></a>
+</div>
+<div class="stage" id="stage" aria-hidden="true">
+<div class="halo"></div>
+<div class="rig" id="rig">
+<div class="eq" id="eq"></div>
+<div class="chip c5"><i>J-POP</i></div><div class="chip n c6"><i>♫</i></div>
+<div class="phone">
+<div class="back"><img src="../icon.png" alt=""></div>
+<div class="edge" style="transform:translateZ(-14px)"></div><div class="edge" style="transform:translateZ(-12px)"></div><div class="edge" style="transform:translateZ(-10px)"></div><div class="edge" style="transform:translateZ(-8px)"></div><div class="edge" style="transform:translateZ(-6px)"></div><div class="edge" style="transform:translateZ(-4px)"></div><div class="edge" style="transform:translateZ(-2px)"></div>
+<div class="face"></div>
+<div class="screen"><img src="../img/ja/s1.webp" alt="" class=on><img src="../img/ja/s2.webp" alt="" loading=lazy><img src="../img/ja/s3.webp" alt="" loading=lazy><img src="../img/ja/s4.webp" alt="" loading=lazy><img src="../img/ja/s5.webp" alt="" loading=lazy></div>
+<div class="glare" id="glare"></div>
+</div>
+<div class="chip c1"><i>アニソン</i></div><div class="chip n c2"><i>♪</i></div><div class="chip c3"><i>誕生日ソング 🎂</i></div><div class="chip c4"><i>バラード</i></div>
+</div></div>
+<div class="cap"><p id="capt" aria-live="off">誰のための曲か伝える</p><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<section><div class="wrap">
+<span class="kick rv">使い方</span>
+<h2 class="rv">アイデアから完成した1曲へ</h2>
+<p class="sub rv">誰のための曲か教えてください。誕生日、結婚式、送別会、友だちとの内輪ネタ。歌詞を書いて歌手が歌い、あなたの写真でクリップまで作れます。</p>
+<div class="cf" id="cf" tabindex="0" aria-label="アプリの画面、横にスクロール">
+<figure><img src="../img/ja/s5.webp" alt="アプリの画面：どの曲もクリップに" loading="lazy" width="640" height="1343"><figcaption>どの曲もクリップに<small>写真を追加すると歌詞が流れる</small></figcaption></figure><figure><img src="../img/ja/s4.webp" alt="アプリの画面：2つのバージョンから選べる" loading="lazy" width="640" height="1343"><figcaption>2つのバージョンから選べる<small>ワンタップで保存・送信</small></figcaption></figure><figure><img src="../img/ja/s3.webp" alt="アプリの画面：スタイルと楽器を選ぶ" loading="lazy" width="640" height="1343"><figcaption>スタイルと楽器を選ぶ<small>J-POP、アニソン、アイドル、バラードなど</small></figcaption></figure><figure><img src="../img/ja/s2.webp" alt="アプリの画面：歌詞はおまかせで完成" loading="lazy" width="640" height="1343"><figcaption>歌詞はおまかせで完成<small>読んで、好きに直してから作る</small></figcaption></figure><figure><img src="../img/ja/s1.webp" alt="アプリの画面：誰のための曲か書く" loading="lazy" width="640" height="1343"><figcaption>誰のための曲か書く<small>誕生日、結婚式、ただの遊びでも</small></figcaption></figure>
+</div>
+<p class="swipe" aria-hidden="true">← 横にスワイプ →</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="kick rv">できること</span>
+<h2 class="rv">ポケットの中にスタジオを</h2>
+<p class="sub rv">どんな音楽スタイルでもプロ品質の曲が作れて、ビジネスにもできます。曲とクリップを作り、収益につながるあなただけのAI歌手を育てましょう。</p>
+<div class="cards">
+<div class="card rv"><div class="ic" aria-hidden="true">✍️</div><b>歌詞はおまかせ</b><span>自然な日本語で、韻と耳に残るサビ付き。読んで直してから曲にできます。</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎤</div><b>男性・女性ボーカル</b><span>J-POP、アニソン、アイドル、バラードなど。2つのバージョンから選べます。</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎬</div><b>歌詞付きクリップ</b><span>写真を追加すると、歌に合わせてぴったり歌詞が表示されます。</span></div><div class="card rv"><div class="ic" aria-hidden="true">🎶</div><b>どんな音楽スタイルも</b><span>J-POP、シティポップ、ボカロ風、J-ROCK、演歌、バラードなど、プロ品質で。</span></div><div class="card rv"><div class="ic" aria-hidden="true">💼</div><b>ビジネスにも</b><span>声が固定されたAI歌手を作り、曲やクリップをリリースして公開できます。</span></div><div class="card rv"><div class="ic" aria-hidden="true">📲</div><b>保存してシェア</b><span>カメラロール、ファイル、LINE、Instagramへワンタップで。</span></div>
+</div></div></section>
+
+<section class="end"><div class="wrap">
+<img class="disc rv" src="../icon.png" alt="" width="150" height="150">
+<h2 class="rv">最初の1曲まで、あと2分</h2>
+<p class="sub rv">ダウンロードして登録したら、最初の1曲を作りましょう。</p>
+<div class="stores" id="stores2">
+<a class="store as" href="https://apps.apple.com/jp/app/id6822004056" aria-label="iPhone向けSonglyをApp Storeからダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>ダウンロード：</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Android向けSonglyをGoogle Playからダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>手に入れよう：</small><b>Google Play</b></span></a>
+</div>
+</div></section>
+</main>
+<footer><a href="../en/legal.html">すべての規約</a><a href="../en/terms.html">利用規約</a><a href="../en/privacy.html">プライバシーポリシー</a><a href="../en/content.html">コンテンツルール</a><a href="../en/ai-rights.html">AIと権利</a><a href="../en/refunds.html">キャンセル・返金</a><a href="../en/accessibility.html">アクセシビリティ</a><a href="../en/support.html">カスタマーサポート</a><a href="mailto:songlysongsai@gmail.com">songlysongsai@gmail.com</a><span>Songly · Tal Geker · 事業者番号 213026958</span></footer>
+<div class="bar" id="bar">
+<a class="store as" href="https://apps.apple.com/jp/app/id6822004056" aria-label="iPhone向けSonglyをApp Storeからダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ap" fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>ダウンロード：</small><b>App Store</b></span></a>
+<a class="store gp" href="https://play.google.com/store/apps/details?id=com.songlysongsai.app" aria-label="Android向けSonglyをGoogle Playからダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d2ff" d="M3.2 1.9 13.1 12 3.2 22.1c-.3-.3-.5-.7-.5-1.2V3.1c0-.5.2-.9.5-1.2z"/><path fill="#00f076" d="M3.2 1.9c.5-.4 1.200-.5 1.900-.1l11.600 6.600-3.600 3.600z"/><path fill="#ff3a44" d="M3.2 22.1 13.1 12l3.600 3.600-11.600 6.600c-.7.4-1.400.3-1.900-.1z"/><path fill="#ffd500" d="m16.700 8.400 4.100 2.300c1 .6 1 2 0 2.600l-4.100 2.300L13.100 12z"/></svg><span><small>手に入れよう：</small><b>Google Play</b></span></a>
+</div>
+<script>window.SONGLY_CAPS=["誰のための曲か伝える", "歌詞はおまかせで完成", "スタイル・ムード・楽器を選ぶ", "2つのバージョンが届く", "そのままクリップにも"]</script><script src="../landing.js?v=2"></script>
+</body></html>
